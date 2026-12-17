@@ -15,3 +15,15 @@ git switch ruoshui-dev
 
 # 合并官方更新
 git merge --no-ff official-sync
+
+# 解决 idf.py build 过程中路径过长的问题 
+$env:CMAKE_NINJA_FORCE_RESPONSE_FILE = "1"
+
+
+cd E:\Document\Software\Program\C\ruoshui-robot
+
+$env:CMAKE_NINJA_FORCE_RESPONSE_FILE = "1"
+
+python scripts/build.py ruoshui-robot/s3-wifi --name ruoshui-s3-wifi --language zh-CN --wake-word nihaoxiaozhi
+
+idf.py -p COM10 flash
