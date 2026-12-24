@@ -27,12 +27,14 @@
 
 #endif
 
-
 #define BUILTIN_LED_GPIO        GPIO_NUM_48
 #define BOOT_BUTTON_GPIO        GPIO_NUM_0
-#define TOUCH_BUTTON_GPIO       GPIO_NUM_47
-#define VOLUME_UP_BUTTON_GPIO   GPIO_NUM_40
-#define VOLUME_DOWN_BUTTON_GPIO GPIO_NUM_39
+
+// A MCP Test: Control a lamp
+#define LAMP_GPIO GPIO_NUM_18
+// #define TOUCH_BUTTON_GPIO       GPIO_NUM_47
+// #define VOLUME_UP_BUTTON_GPIO   GPIO_NUM_40
+// #define VOLUME_DOWN_BUTTON_GPIO GPIO_NUM_39
 
 #define DISPLAY_SDA_PIN GPIO_NUM_41
 #define DISPLAY_SCL_PIN GPIO_NUM_42
@@ -51,9 +53,5 @@
 
 #define DISPLAY_MIRROR_X true
 #define DISPLAY_MIRROR_Y true
-
-
-// A MCP Test: Control a lamp
-#define LAMP_GPIO GPIO_NUM_18
 
 #endif // _BOARD_CONFIG_H_

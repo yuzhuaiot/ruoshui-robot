@@ -27,3 +27,5 @@ $env:CMAKE_NINJA_FORCE_RESPONSE_FILE = "1"
 python scripts/build.py ruoshui-robot/s3-wifi --name ruoshui-s3-wifi --language zh-CN --wake-word nihaoxiaozhi
 
 idf.py -p COM10 flash monitor 
+
+python scripts/build.py ruoshui-robot/s3-wifi-motor --name ruoshui-s3-wifi-motor --language zh-TW --wake-word nihaoxiaozhi
