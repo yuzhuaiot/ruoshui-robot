@@ -7,6 +7,7 @@
 #include "config.h"
 #include "mcp_server.h"
 #include "lamp_controller.h"
+#include "car_controller.h"
 #include "led/single_led.h"
 #include "assets/lang_config.h"
 
@@ -20,6 +21,7 @@
 #endif
 
 #define TAG "RuoshuiS3WifiMotor"
+
 
 class RuoshuiS3WifiMotor : public WifiBoard {
 private: 
@@ -111,6 +113,7 @@ private:
 
     // 物联网初始化，逐步迁移到 MCP 协议
     void InitializeTools() {
+        static CarController car_controller("stop");
         static LampController lamp(LAMP_GPIO);
     }
 
@@ -125,7 +128,7 @@ public:
 
     virtual Led* GetLed() override {
         static SingleLed led(BUILTIN_LED_GPIO);
-        return &led;
+        return &led;                                                                                                                                                                                                                                                                                    
     }
 
     virtual AudioCodec* GetAudioCodec() override {
